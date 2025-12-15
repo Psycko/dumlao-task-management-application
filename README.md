@@ -50,7 +50,25 @@ Before running this application, ensure you have:
    cd dumlao-task-management-application
    ```
 
-2. **Install dependencies**:
+2. **Create a virtual environment**:
+   ```bash
+   # Windows
+   python -m venv .venv
+   .venv\Scripts\activate
+   
+   # macOS/Linux
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+   After running the activation command, you should see `(.venv)` at the beginning of your terminal prompt, indicating the virtual environment is active.
+
+   To deactivate the virtual environment when done, run:
+   ```bash
+   deactivate
+   ```
+
+3. **Install dependencies**:
    ```bash
    pip install -r requirements.txt
    ```
@@ -59,7 +77,7 @@ Before running this application, ensure you have:
    - `pymongo==4.15.5` - MongoDB Python driver
    - `dnspython==2.8.0` - DNS support for MongoDB
 
-3. **Start MongoDB**:
+4. **Start MongoDB**:
    ```bash
    # Windows (if installed as service)
    net start MongoDB
